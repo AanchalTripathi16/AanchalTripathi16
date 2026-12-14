@@ -13,8 +13,12 @@
 **Web3:** wagmi · viem · ethers.js · Solana · Stellar
 **Infra:** AWS · Docker · Vercel · Git
 
-### 📌 Featured
-- **[Dexter](https://dexterlab-ruddy.vercel.app)** — dashboard for AI trading agents (live demo)
-- **EasyChainCoder** — one-click Web3 dApp: swap, bridge, liquidity and token launcher
+### 💼 Products I've worked on
+- **FounderLayer.ai** — AI agents that create brand content (full-stack & AI)
+- **SurfLiquid** — DeFi yield platform (frontend)
+- **Stellar DEX** — decentralised exchange (frontend)
+- **Dexter AI** — AI trading assistant (frontend)
+
+*Most of my work is in private company repositories — happy to walk through the architecture in a conversation.*
 
 📫 [LinkedIn](https://linkedin.com/in/anchal-tripathi-627203218) · aanchaltripathi1620@gmail.com
